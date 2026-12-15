@@ -5,14 +5,15 @@
 ***********************************************/
 
 var CHUNN_CAPTION_NEWS_ENABLED = ("true" === "true");
-var CHUNN_BASE_URL = "https://chunn-suite.leo-vance-lab4.workers.dev";
+var CHUNN_BASE_URL = "https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/main";
 var CHUNN_FIREBASE_PROJECT_NUMBER = "";
-if (CHUNN_BASE_URL.indexOf("__CHUNN_") === 0) {
-  CHUNN_BASE_URL = "https://chunn-suite.hoortoo-nvt.workers.dev";
+if (CHUNN_BASE_URL.indexOf("__CHUNN__") === 0) {
+  CHUNN_BASE_URL = "https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/main";
 }
-var CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.leo-vance-lab4.workers.dev/assets/frame_gold_royal.png";
-if (!CHUNN_WIDGET_FRAME_URL || CHUNN_WIDGET_FRAME_URL.indexOf("__CHUNN_") === 0) {
-  CHUNN_WIDGET_FRAME_URL = CHUNN_BASE_URL + "/assets/frame_gold_royal.png";
+
+var CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_shin_collage.png";
+if (!CHUNN_WIDGET_FRAME_URL || CHUNN_WIDGET_FRAME_URL.indexOf("__CHUNN__") === 0) {
+  CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_shin_collage.png";
 }
 var CHUNN_CUSTOM_CAPTIONS = [];
 if (!Array.isArray(CHUNN_CUSTOM_CAPTIONS)) {
