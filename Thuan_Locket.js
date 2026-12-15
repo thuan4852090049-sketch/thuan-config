@@ -15,7 +15,6 @@ var CHUNN_WIDGET_FRAME_URL = "https://raw.githubusercontent.com/thuan4852090049-
 if (!CHUNN_WIDGET_FRAME_URL || CHUNN_WIDGET_FRAME_URL.indexOf("__CHUNN__") === 0) {
   CHUNN_WIDGET_FRAME_URL = "https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/main/assets/frame_pig_friends.png";
 }
-}
 var CHUNN_CUSTOM_CAPTIONS = [];
 if (!Array.isArray(CHUNN_CUSTOM_CAPTIONS)) {
   CHUNN_CUSTOM_CAPTIONS = [];
