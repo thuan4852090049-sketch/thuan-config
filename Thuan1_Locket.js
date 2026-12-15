@@ -1,6 +1,6 @@
-js
+
 /***********************************************
-> Locket Gold • Nguyễn Văn Trường (@06_chunn)
+> Locket Gold • Trương Võ Huy Thuận (@hythuan_ne)
 > Cá nhân hóa cho Locket: giữ nguyên filter/khung mới nhất từ server,
 > mở khóa Gold, Video dài, Camera Styles, AI Looks & Photobooth.
 ***********************************************/
@@ -732,8 +732,8 @@ if (typeof $response === "undefined" || $response === null) {
             title: "Locket Gold",
             feature_set: [
                 {
-                    title: "✨ Nguyễn Văn Trường",
-                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @06_chunn nhé 💛",
+                    title: "Trương Võ Huy Thuận 🐷",
+                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @hythuan_ne nhé 💛",
                     imageURL: CHUNN_BASE_URL + "/assets/chunn_cat.png"
                 }
             ],
@@ -1289,7 +1289,7 @@ if (typeof $response === "undefined" || $response === null) {
         ]
     },
     {
-        "section": "👑 Nguyễn Văn Trường",
+        "section": "Trương Võ Huy Thuận 🐷",
         "items": [
             {
                 "overlay_id": "caption:chunn06",
