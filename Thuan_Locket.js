@@ -11,9 +11,9 @@ if (CHUNN_BASE_URL.indexOf("__CHUNN__") === 0) {
   CHUNN_BASE_URL = "https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/main";
 }
 
-var CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_shin_collage.png";
+var CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_pig_friends.png";
 if (!CHUNN_WIDGET_FRAME_URL || CHUNN_WIDGET_FRAME_URL.indexOf("__CHUNN__") === 0) {
-  CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_shin_collage.png";
+  CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_pig_friends.png";
 }
 var CHUNN_CUSTOM_CAPTIONS = [];
 if (!Array.isArray(CHUNN_CUSTOM_CAPTIONS)) {
