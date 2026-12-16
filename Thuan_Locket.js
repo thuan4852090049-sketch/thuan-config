@@ -12,7 +12,7 @@ if (CHUNN_BASE_URL.indexOf("__CHUNN_") === 0) {
 }
 var CHUNN_WIDGET_FRAME_URL =  "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_pig_friends.png";
 if (!CHUNN_WIDGET_FRAME_URL || CHUNN_WIDGET_FRAME_URL.indexOf("__CHUNN_") === 0) {
-  CHUNN_WIDGET_FRAME_URL = CHUNN_BASE_URL + "/assets/frame_gold_royal.png";
+  CHUNN_WIDGET_FRAME_URL = CHUNN_BASE_URL + "/assets/frame_pig_friends.png";
 }
 var CHUNN_CUSTOM_CAPTIONS = [];
 if (!Array.isArray(CHUNN_CUSTOM_CAPTIONS)) {
