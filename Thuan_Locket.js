@@ -1,6 +1,6 @@
 
 /***********************************************
-> Locket Gold • Huy Thuận (@hythuan_06)
+> Locket Gold • Huy Thuận (@hythuan_ne)
 > Cá nhân hóa cho Locket: giữ nguyên filter/khung mới nhất từ server,
 > mở khóa Gold, Video dài, Camera Styles, AI Looks & Photobooth.
 ***********************************************/
