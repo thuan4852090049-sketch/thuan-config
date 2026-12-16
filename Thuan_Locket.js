@@ -732,7 +732,7 @@ if (typeof $response === "undefined" || $response === null) {
                 {
                     title: "✨ Trương Võ Huy Thuận",
                     body: "Locket Gold đã kích hoạt • Follow TikTok ID: @hythuan_ne 💛",
-                    imageURL: CHUNN_BASE_URL + "/assets/chunn_cat.png"
+                    imageURL: "https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/refs/heads/main/lk.jpg"
                 }
             ],
             primary_button_title: "Bắt đầu",
