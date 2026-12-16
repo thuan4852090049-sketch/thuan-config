@@ -1,10 +1,9 @@
 
 /***********************************************
-> Locket Gold • Nguyễn Văn Trường (@06_chunn)
+> Locket Gold • Huy Thuận (@hythuan_06)
 > Cá nhân hóa cho Locket: giữ nguyên filter/khung mới nhất từ server,
 > mở khóa Gold, Video dài, Camera Styles, AI Looks & Photobooth.
 ***********************************************/
-
 var CHUNN_CAPTION_NEWS_ENABLED = ("true" === "true");
 var CHUNN_BASE_URL = "https://chunn-suite.leo-vance-lab4.workers.dev";
 var CHUNN_FIREBASE_PROJECT_NUMBER = "";
@@ -91,7 +90,6 @@ function buildChunnCameraFilterConfig(existingStr) {
   }
 
   var customAiItems = [
-    ["ai_idol_admin", "Admin Văn Trường 👑", ["#0E7C5B", "#D1FAE5"]],
     ["ai_idol_domixi", "Độ Mixi", ["#334155", "#E2E8F0"]],
     ["ai_idol_jack", "Jack - J97", ["#EF4444", "#FEE2E2"]],
     ["ai_idol_sontung", "Sơn Tùng M-TP", ["#F59E0B", "#FEF3C7"]],
@@ -732,8 +730,8 @@ if (typeof $response === "undefined" || $response === null) {
             title: "Locket Gold",
             feature_set: [
                 {
-                    title: "✨ Nguyễn Văn Trường",
-                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @06_chunn nhé 💛",
+                    title: "✨ Huy Thuận",
+                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @hythuan_ne 💛",
                     imageURL: CHUNN_BASE_URL + "/assets/chunn_cat.png"
                 }
             ],
@@ -1289,7 +1287,7 @@ if (typeof $response === "undefined" || $response === null) {
         ]
     },
     {
-        "section": "👑 Nguyễn Văn Trường",
+        "section": "✨ Trương Võ Huy Thuận",
         "items": [
             {
                 "overlay_id": "caption:chunn06",
@@ -1303,11 +1301,11 @@ if (typeof $response === "undefined" || $response === null) {
                         ]
                     },
                     "icon": {
-                        "data": "👑",
+                        "data": "🐷",
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "Nguyễn Văn Trường",
+                    "text": "Huy Thuận",
                     "text_color": "#FFFFFF",
                     "type": "static_content"
                 }
@@ -1323,11 +1321,11 @@ if (typeof $response === "undefined" || $response === null) {
                         ]
                     },
                     "icon": {
-                        "data": "🌷",
+                        "data": "🐷",
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "Feeling Cute",
+                    "text": "Thùy Duyên",
                     "localized_text": {
                         "en": "Feeling Cute",
                         "vn": "Cảm thấy dthw"
