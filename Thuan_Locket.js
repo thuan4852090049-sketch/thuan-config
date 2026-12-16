@@ -1287,7 +1287,7 @@ if (typeof $response === "undefined" || $response === null) {
         ]
     },
     {
-        "section": "✨ Trương Võ Huy Thuận",
+        "section": "Trương Võ Huy Thuận 🐷",
         "items": [
             {
                 "overlay_id": "caption:chunn06",
