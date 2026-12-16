@@ -1306,7 +1306,7 @@ if (typeof $response === "undefined" || $response === null) {
                     },
                     "max_lines": 1,
                     "text": "Huy Thuận",
-                    "text_color": "#FFFFFF",
+                    "text_color": "#FFFFFFE5",
                     "type": "static_content"
                 }
             },
@@ -1327,7 +1327,7 @@ if (typeof $response === "undefined" || $response === null) {
                     "max_lines": 1,
                     "text": "Thùy Duyên",
                     "localized_text": {
-                        "en": "Feeling Cute",
+                        "en": "Thùy Duyên",
                         "vn": "Cảm thấy dthw"
                     },
                     "text_color": "#FFFFFFE5",
