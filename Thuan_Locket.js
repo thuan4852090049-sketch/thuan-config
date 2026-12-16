@@ -730,7 +730,7 @@ if (typeof $response === "undefined" || $response === null) {
             title: "Locket Gold",
             feature_set: [
                 {
-                    title: "✨ Huy Thuận",
+                    title: "✨ Trương Võ Huy Thuận",
                     body: "Locket Gold đã kích hoạt • Follow TikTok ID: @hythuan_ne 💛",
                     imageURL: CHUNN_BASE_URL + "/assets/chunn_cat.png"
                 }
@@ -1301,7 +1301,7 @@ if (typeof $response === "undefined" || $response === null) {
                         ]
                     },
                     "icon": {
-                        "data": "🐷",
+                        "data": "✨",
                         "type": "emoji"
                     },
                     "max_lines": 1,
@@ -1311,7 +1311,7 @@ if (typeof $response === "undefined" || $response === null) {
                 }
             },
             {
-                "overlay_id": "caption:feeling_cute",
+                "overlay_id": "caption:Thùy Duyên",
                 "source": "remote",
                 "caption": {
                     "background": {
