@@ -2,14 +2,14 @@
 #!desc=✨ [Server 2] Trương Võ Huy Thuận (TikTok: @hythuan_ne) — Locket Gold, Photobooth, AI Looks, YouTube, Spotify, SoundCloud & Chặn QC.
 #!version=2.2.61
 #!date=2026-12-14
-#!author=Nguyễn Văn Trường (@06_chunn)
+#!author=Trương Võ Huy Thuận (@hythuan_ne)
 #!homepage=https://chunn-suite.leo-vance-lab3.workers.dev
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/VIP.png
 #!system=ios
 #!category=👑 Trương Võ Huy Thuận
 
 [General]
-# --- Cấu hình lõi mạng & DNS nội bộ (Nguyễn Văn Trường) ---
+# --- Cấu hình lõi mạng & DNS nội bộ ---
 ipv6 = false
 bypass-system = true
 dns-server = 1.1.1.1, 8.8.8.8, 1.0.0.1, 8.8.4.4
@@ -26,9 +26,9 @@ hostname = %APPEND% api.locketcamera.com, us-central1-locket-4252a.cloudfunction
 
 [Script]
 # Native editable Quote / Breaking News captions routed via [URL Rewrite] 307 below
-# --- 1. Locket Gold, Camera Styles & Remote Config (Nguyễn Văn Trường • @06_chunn) ---
+# --- 1. Locket Gold, Camera Styles & Remote Config (Trương Võ Huy Thuận • @hythuan_ne) ---
 NVT_Locket_Cfg_Req = type=http-request, pattern=^https?:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/.*, script-path=https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/refs/heads/main/Thuan_Locket.js, timeout=60
-NVT_Locket_Cfg_Res = type=http-response, pattern=^https?:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/.*, script-path=https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/refs/heads/main/Thuan_Locket.js, max-size=-1, timeout=60
+NVT_Locket_Cfg_Res = type=http-response, pattern=^https?:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/.*, script-path=https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/refs/heads/main/Thuan_Locket.js, requires-body=1, max-size=-1, timeout=60
 NVT_Locket_RC_Hdr = type=http-request, pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts|subscribers), script-path=https://chunn-suite.leo-vance-lab3.workers.dev/js/revenuecat_multi.js?v=2.2.22, timeout=60
 NVT_Locket_RC_Main = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://chunn-suite.leo-vance-lab3.workers.dev/js/revenuecat_multi.js?v=2.2.22, requires-body=1, max-size=-1, timeout=60
 NVT_Locket_RC_Bak = type=http-response, pattern=^https:\/\/api\.rc-backup\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://chunn-suite.leo-vance-lab3.workers.dev/js/revenuecat_multi.js?v=2.2.22, requires-body=1, max-size=-1, timeout=60
