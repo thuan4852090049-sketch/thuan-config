@@ -17,9 +17,9 @@ if (!CHUNN_ASSET_URL || CHUNN_ASSET_URL.indexOf("__CHUNN_") === 0) {
   CHUNN_ASSET_URL = CHUNN_BASE_URL;
 }
 var CHUNN_ASSET_BASE = CHUNN_ASSET_URL.replace(/\/+$/, "");
-var CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.hoortoo-nvt.workers.dev/assets/frame_pig_friends.png";
+var CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.leo-vance-lab3.workers.dev/assets/frame_pink_polka_dots.png";
 if (!CHUNN_WIDGET_FRAME_URL || CHUNN_WIDGET_FRAME_URL.indexOf("__CHUNN_") === 0) {
-  CHUNN_WIDGET_FRAME_URL = CHUNN_BASE_URL + "/assets/frame_pig_friends.png";
+  CHUNN_WIDGET_FRAME_URL = CHUNN_BASE_URL + "/assets/frame_pink_polka_dots.png";
 }
 var CHUNN_CUSTOM_CAPTIONS = [];
 if (!Array.isArray(CHUNN_CUSTOM_CAPTIONS)) {
