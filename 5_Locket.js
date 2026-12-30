@@ -5313,44 +5313,6 @@ if (typeof $response === "undefined" || $response === null) {
             })
           };
         }
-        var gamingBadgeSection = makeBadgeSection("🎮 Gaming VIP", [
-          ["bosscuoi", "Boss cuối", false],
-          ["bachu", "Bá Chủ Giang Hồ", false],
-          ["freefire", "FREE FIRE", false],
-          ["lienquan", "LIÊN QUÂN", false],
-          ["pubg", "PUBG MOBILE", false],
-          ["lol", "LIÊN MINH HUYỀN THOẠI", true],
-          ["valorant", "VALORANT", false],
-          ["fconline", "FC ONLINE", false],
-          ["genshin", "GENSHIN IMPACT", false],
-          ["hsr", "HONKAI: STAR RAIL", true],
-          ["minecraft", "MINECRAFT", false],
-          ["roblox", "ROBLOX", false],
-          ["gamethu", "Game thủ", false],
-          ["dangchoigame", "Đang chơi game", false]
-        ]);
-        var vipCoupleBadgeSection = makeBadgeSection("👑 Danh Hiệu VIP & Couple", [
-          ["top1server", "TOP 1 SERVER", false],
-          ["chutich", "Chủ Tịch", false],
-          ["daigia", "Đại Gia Ngầm", false],
-          ["thienthan", "Thiên Thần", false],
-          ["acquy", "Ác Quỷ Đáng Yêu", false],
-          ["dacochu", "Đã Có Chủ", false],
-          ["docthan", "Độc Thân Vui Tính", false],
-          ["crushvip", "Crush Của Cậu", false],
-          ["cuccung", "Cục Cưng VIP", false],
-          ["slay", "ĐỈNH NÓC SLAY", false]
-        ]);
-        var genz3dBadgeSection = makeBadgeSection("🧸 Nhãn 3D & Trend Gen Z", [
-          ["ssr", "Thẻ Bài SSR", false],
-          ["capybara", "Capybara Chill", false],
-          ["hoangthuong", "Hoàng Thượng", false],
-          ["cudem", "Cú Đêm Chính Hiệu", false],
-          ["deadline", "Cày Deadline", false],
-          ["trasua", "Nghiện Trà Sữa", false],
-          ["noel", "MERRY CHRISTMAS", false],
-          ["tet2026", "TẾT 2026 RỰC RỠ", false]
-        ]);
         function makeMemeSection(title, defs) {
           return {
             section: title,
