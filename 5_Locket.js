@@ -1,5 +1,5 @@
 /***********************************************
-> Locket Gold • Nguyễn Văn Trường (@06_chunn)
+> Locket Gold • Trương Võ Huy Thuận (@0hythuan_ne)
 > Cá nhân hóa cho Locket: giữ nguyên filter/khung mới nhất từ server,
 > mở khóa Gold, Video dài, Camera Styles, AI Looks & Photobooth.
 ***********************************************/
@@ -248,7 +248,6 @@ function buildChunnCameraFilterConfig(existingStr) {
   }
 
   var customAiItems = [
-    ["ai_idol_admin", "Admin Văn Trường 👑", ["#0E7C5B", "#D1FAE5"]],
     ["ai_idol_domixi", "Độ Mixi", ["#334155", "#E2E8F0"]],
     ["ai_idol_jack", "Jack - J97", ["#EF4444", "#FEE2E2"]],
     ["ai_idol_sontung", "Sơn Tùng M-TP", ["#F59E0B", "#FEF3C7"]],
@@ -1038,9 +1037,9 @@ if (typeof $response === "undefined" || $response === null) {
             title: "Locket Gold",
             feature_set: [
                 {
-                    title: "✨ Nguyễn Văn Trường",
-                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @06_chunn nhé 💛",
-                    imageURL: CHUNN_ASSET_BASE + "/assets/chunn_cat.png"
+                    title: "✨ Trương Võ Huy Thuận",
+                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @hythuan_ne 💛",
+                    imageURL: "https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/refs/heads/main/lkg.png"
                 }
             ],
             primary_button_title: "Bắt đầu",
@@ -1694,7 +1693,7 @@ if (typeof $response === "undefined" || $response === null) {
         ]
     },
     {
-        "section": "👑 Nguyễn Văn Trường",
+        "section": "Huy Thuan Caption",
         "items": [
             {
                 "overlay_id": "caption:chunn06",
@@ -1712,7 +1711,7 @@ if (typeof $response === "undefined" || $response === null) {
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "Nguyễn Văn Trường",
+                    "text": "Huy Thuan",
                     "text_color": "#FFFFFF",
                     "type": "static_content"
                 }
@@ -1728,13 +1727,13 @@ if (typeof $response === "undefined" || $response === null) {
                         ]
                     },
                     "icon": {
-                        "data": "🌷",
+                        "data": "🐷",
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "Feeling Cute",
+                    "text": "Thùy ",
                     "localized_text": {
-                        "en": "Feeling Cute",
+                        "en": "Thùy Duyên",
                         "vn": "Cảm thấy dthw"
                     },
                     "text_color": "#FFFFFFE5",
