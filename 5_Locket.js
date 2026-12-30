@@ -1,5 +1,5 @@
 /***********************************************
-> Locket Gold • Nguyễn Văn Trường (@06_chunn)
+> Locket Gold • Huy Thuận (@hythuan_ne)
 > Cá nhân hóa cho Locket: giữ nguyên filter/khung mới nhất từ server,
 > mở khóa Gold, Video dài, Camera Styles, AI Looks & Photobooth.
 ***********************************************/
@@ -17,9 +17,9 @@ if (!CHUNN_ASSET_URL || CHUNN_ASSET_URL.indexOf("__CHUNN_") === 0) {
   CHUNN_ASSET_URL = CHUNN_BASE_URL;
 }
 var CHUNN_ASSET_BASE = CHUNN_ASSET_URL.replace(/\/+$/, "");
-var CHUNN_WIDGET_FRAME_URL = "none";
+var CHUNN_WIDGET_FRAME_URL = "https://chunn-suite.leo-vance-lab9.workers.dev/assets/frame_pink_polka_dots.png";
 if (!CHUNN_WIDGET_FRAME_URL || CHUNN_WIDGET_FRAME_URL.indexOf("__CHUNN_") === 0) {
-  CHUNN_WIDGET_FRAME_URL = "none";
+  CHUNN_WIDGET_FRAME_URL = CHUNN_BASE_URL + "/assets/frame_pink_polka_dots.png";
 }
 var CHUNN_CUSTOM_CAPTIONS = [];
 if (!Array.isArray(CHUNN_CUSTOM_CAPTIONS)) {
@@ -239,7 +239,6 @@ function buildChunnCameraFilterConfig(existingStr) {
   }
 
   var customAiItems = [
-    ["ai_idol_admin", "Admin Văn Trường 👑", ["#0E7C5B", "#D1FAE5"]],
     ["ai_idol_domixi", "Độ Mixi", ["#334155", "#E2E8F0"]],
     ["ai_idol_jack", "Jack - J97", ["#EF4444", "#FEE2E2"]],
     ["ai_idol_sontung", "Sơn Tùng M-TP", ["#F59E0B", "#FEF3C7"]],
@@ -1029,9 +1028,9 @@ if (typeof $response === "undefined" || $response === null) {
             title: "Locket Gold",
             feature_set: [
                 {
-                    title: "✨ Nguyễn Văn Trường",
-                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @06_chunn nhé 💛",
-                    imageURL: CHUNN_ASSET_BASE + "/assets/chunn_cat.png"
+                    title: "✨ Trương Võ Huy Thuận",
+                    body: "Locket Gold đã kích hoạt • Follow TikTok ID: @hythuan_ne 💛",
+                    imageURL: "https://raw.githubusercontent.com/thuan4852090049-sketch/thuan-config/refs/heads/main/lkg.png"
                 }
             ],
             primary_button_title: "Bắt đầu",
@@ -1685,7 +1684,7 @@ if (typeof $response === "undefined" || $response === null) {
         ]
     },
     {
-        "section": "👑 Nguyễn Văn Trường",
+        "section": "tiktok:@hythun_ne",
         "items": [
             {
                 "overlay_id": "caption:chunn06",
@@ -1703,7 +1702,7 @@ if (typeof $response === "undefined" || $response === null) {
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "Nguyễn Văn Trường",
+                    "text": "Huy Thuan",
                     "text_color": "#FFFFFF",
                     "type": "static_content"
                 }
@@ -1719,13 +1718,13 @@ if (typeof $response === "undefined" || $response === null) {
                         ]
                     },
                     "icon": {
-                        "data": "🌷",
+                        "data": "🐷",
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "Feeling Cute",
+                    "text": "Thùy Duyên",
                     "localized_text": {
-                        "en": "Feeling Cute",
+                        "en": "Thùy Duyên",
                         "vn": "Cảm thấy dthw"
                     },
                     "text_color": "#FFFFFFE5",
@@ -5325,34 +5324,6 @@ if (typeof $response === "undefined" || $response === null) {
             })
           };
         }
-        var gamingBadgeSection = makeBadgeSection("🎮 Gaming VIP", [
-          ["bosscuoi", "Boss cuối", false],
-          ["bachu", "Bá Chủ Giang Hồ", false],
-          ["freefire", "FREE FIRE", false],
-          ["lienquan", "LIÊN QUÂN", false],
-          ["pubg", "PUBG MOBILE", false],
-          ["lol", "LIÊN MINH HUYỀN THOẠI", true],
-          ["valorant", "VALORANT", false],
-          ["fconline", "FC ONLINE", false],
-          ["genshin", "GENSHIN IMPACT", false],
-          ["hsr", "HONKAI: STAR RAIL", true],
-          ["minecraft", "MINECRAFT", false],
-          ["roblox", "ROBLOX", false],
-          ["gamethu", "Game thủ", false],
-          ["dangchoigame", "Đang chơi game", false]
-        ]);
-        var vipCoupleBadgeSection = makeBadgeSection("👑 Danh Hiệu VIP & Couple", [
-          ["top1server", "TOP 1 SERVER", false],
-          ["chutich", "Chủ Tịch", false],
-          ["daigia", "Đại Gia Ngầm", false],
-          ["thienthan", "Thiên Thần", false],
-          ["acquy", "Ác Quỷ Đáng Yêu", false],
-          ["dacochu", "Đã Có Chủ", false],
-          ["docthan", "Độc Thân Vui Tính", false],
-          ["crushvip", "Crush Của Cậu", false],
-          ["cuccung", "Cục Cưng VIP", false],
-          ["slay", "ĐỈNH NÓC SLAY", false]
-        ]);
         var genz3dBadgeSection = makeBadgeSection("🧸 Nhãn 3D & Trend Gen Z", [
           ["ssr", "Thẻ Bài SSR", false],
           ["capybara", "Capybara Chill", false],
